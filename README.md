@@ -2,7 +2,11 @@
 
 42 small React Native interactions in one app: buttons that morph and burst, inputs that roll and draw, text that types itself, lists you swipe, stack and drag-select, overlays that grow out of a dot or a button, charts you scrub, a circular theme reveal, and Skia effects like a reactive dot grid, frosted orbs and shader image transitions. Each one is a single, self-contained file written from scratch with Reanimated 4, Gesture Handler 3 and React Native Skia.
 
-https://github.com/user-attachments/assets/REPLACE-WITH-UPLOADED-DEMO
+
+
+https://github.com/user-attachments/assets/c67e2081-19d2-4834-9e1d-d90eb5b093f7
+
+
 
 _Demo recorded on the iOS Simulator: [docs/demo.mp4](docs/demo.mp4)._
 
