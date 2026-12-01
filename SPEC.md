@@ -9,8 +9,11 @@ scratch from a one-line description of the behaviour; nothing is ported from ano
   Utilities). Each row: title and a one-line hint of what to try.
 - Lab screen: back button, title and hint in a header; the interaction fills the rest. Hardware back returns
   to the list on Android. A deep link ending in `/lab/<id>` opens one interaction directly.
-- Registry: each group folder (`src/lab/controls`, `content`, `surfaces`, `effects`) exports `labs: Lab[]`;
-  `src/lab/index.ts` concatenates them. Adding an interaction is one file plus one line.
+- Package: each interaction is one component in `src/<group folder>/` (`controls`, `content`, `surfaces`,
+  `effects`), exported by name from `src/index.tsx` with typed props. Content, callbacks and haptics are props;
+  icons and haptics reach the components through `InteractionLabProvider`.
+- Registry (example app): `example/src/lab/<group>.ts(x)` each export `labs: Lab[]`; `example/src/lab/index.ts`
+  concatenates them. Adding an interaction is one component file, one export and one line.
 
 ## Interactions
 

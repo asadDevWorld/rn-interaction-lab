@@ -22,7 +22,12 @@ export const radius = { sm: 8, md: 14, lg: 20, xl: 28, pill: 999 } as const;
 export const space = { xs: 4, sm: 8, md: 12, lg: 16, xl: 24, xxl: 32 } as const;
 
 export const type = {
-  title: { fontSize: 28, fontWeight: '800' as const, letterSpacing: -0.5, color: colors.text },
+  title: {
+    fontSize: 28,
+    fontWeight: '800' as const,
+    letterSpacing: -0.5,
+    color: colors.text,
+  },
   heading: { fontSize: 18, fontWeight: '700' as const, color: colors.text },
   body: { fontSize: 15, color: colors.text },
   caption: { fontSize: 13, color: colors.textMuted },
